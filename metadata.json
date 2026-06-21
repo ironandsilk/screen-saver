@@ -1,0 +1,5 @@
+{
+  "name": "Windows 95 3D Maze Reborn",
+  "description": "A high-fidelity React recreation of the classic Windows 95/98 3D Maze screensaver using Three.js, featuring procedural maze generation, autonomous navigation with right-hand/left-hand rules, and retro aesthetics.",
+  "requestFramePermissions": []
+}
